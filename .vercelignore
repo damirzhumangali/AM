@@ -1,0 +1,7 @@
+node_modules
+dist
+dist-ssr
+.DS_Store
+*.log
+.vercel
+public/audio/nbhd-sweater-weather-edit.mp3
